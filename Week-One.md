@@ -96,5 +96,5 @@ ChatGPT:<br>
 Automated Network Scanning: IBM might be scanning public IPs for vulnerabilities or doing research.<br>
 Cloud or Hosting Services: IBM offers cloud and enterprise services, and the traffic could be coming from one of their hosted services.<br>
 Legitimate Traffic: If your droplet is interacting with IBM systems or services, this could be valid traffic.<br>
-<br><br>
+<br>
 I want to dig further and I should but for now this is where I'm at. I will let the droplet run for a bit more and then check back tomorrow before class or might redo this part of the assignment again before next week just so I can try to find some malicious ones that should be fun. It's my bad for not checking the logs earlier, I should do it again.
