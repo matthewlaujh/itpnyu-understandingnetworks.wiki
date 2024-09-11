@@ -1,1 +1,1 @@
-Welcome to the itpnyu-understandingnetworks wiki!
+Welcome to Matthew's Understanding Networks blog!
