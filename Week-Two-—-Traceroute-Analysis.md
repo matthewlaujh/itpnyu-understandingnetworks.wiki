@@ -32,10 +32,16 @@ Did a quick look through my history and it might've been because of the way the 
 **Tracerouting the domains**
 
 [Link to traced routes](https://docs.google.com/spreadsheets/d/1KueIZ79i7ofkp5TcF6HTBjT-yu_n4cc8iGbtk7UFcII/edit?usp=sharing)
+[Link to IP info images of each route](https://github.com/matthewlaujh/itpnyu-understandingnetworks/tree/5a61792bc02a8141b86ae6b2ceb390b451b48bd8/week2)
 
 First 3 routes traced were always my router, and I'm assuming a server somewhere in my building and then one in the area before they split out to other places. Looking at the initial findings, I found that domains from the same parent companies share the same-ish route (WhatsApp and Instagram) (Gmail and Google Calendar). And in the case of the google ones, they took the same amount of routes to reach the server. I'm not sure if that's true for the meta-owned companies cause they timed out after 64. The google ones had shorter routes cause they just pointed me towards a server in New York. The meta-owned companies bounced around New York and New Jersey before it reached hidden IPs timing out. Same for telegram and spotify. Based on these I'm suspecting that cause they're web apps, they're all just going to the nearest possible server of the company and then something else happens there cause they're not pages that get loaded once, they stay on.
 
 But these are pretty boring, the slightly more interesting one was Github which went to Virgina before it hit hidden IPs and timed out. For RGA and my website they went to AWS before getting lost in hidden IPs and timing out. For Accenture it actually made it to an IP which was similar to the initial trace IP before hitting hidden IPs and timing out, which I'm assuming should mean they actually reached the server or an adjacent server that was actually hosting the site. 
 
+Interesting thing happened when I was committing the images of the traced route IPs to this repo —
+
+![](week2/error.png)
+
+They thought they were keys hahaha!
 
 
