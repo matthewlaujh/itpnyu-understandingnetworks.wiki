@@ -26,8 +26,16 @@ _Feel free to obfuscate the endpoints if you don’t want us to know what sites 
 
 Jasmine uses the same browser and she found a way to find the history deep in the library files, the next thing is that it's in sqlite3 and I'm not familiar with that so I will be using some LLM assistance and googling to find the right commands to find the information needed. Not too surprised about my search history it's mainly email, chat messaging platforms and social media, spotify and github(for some reason).
 
-Did a quick look through my history and it might've been because of the way the browser handles pinned tabs or something but the bulk of my top 20 domains were my pinned tabs or domains adjecent to that. It was my messaging sites (telegram and whatsapp, and the pages associated with those, various different chats), productivity sites (gmail and google calendar), and social/entertainment sites (spotify and instagram) and also github just cause I've been using it alot.
+Did a quick look through my history and it might've been because of the way the browser handles pinned tabs or something but the bulk of my top 20 domains were my pinned tabs or domains adjecent to that. It was my messaging sites (telegram and whatsapp, and the pages associated with those, various different chats), productivity sites (gmail and google calendar), and social/entertainment sites (spotify and instagram) and also github just cause I've been using it a lot. On top of those usual domains I access, I also met up with some ex-colleagues who were visiting and while we were talking and that reminded me that it could be interesting to trace the route to the company's website (rga) and while I was at it, I also added my current workplace to the list of domains to trace route to. (accenture)
 
 
 **Tracerouting the domains**
+
+[Link to traced routes](https://docs.google.com/spreadsheets/d/1KueIZ79i7ofkp5TcF6HTBjT-yu_n4cc8iGbtk7UFcII/edit?usp=sharing)
+
+First 3 routes traced were always my router, and I'm assuming a server somewhere in my building and then one in the area before they split out to other places. Looking at the initial findings, I found that domains from the same parent companies share the same-ish route (WhatsApp and Instagram) (Gmail and Google Calendar). And in the case of the google ones, they took the same amount of routes to reach the server. I'm not sure if that's true for the meta-owned companies cause they timed out after 64. The google ones had shorter routes cause they just pointed me towards a server in New York. The meta-owned companies bounced around New York and New Jersey before it reached hidden IPs timing out. Same for telegram and spotify. Based on these I'm suspecting that cause they're web apps, they're all just going to the nearest possible server of the company and then something else happens there cause they're not pages that get loaded once, they stay on.
+
+But these are pretty boring, the slightly more interesting one was Github which went to Virgina before it hit hidden IPs and timed out. For RGA and my website they went to AWS before getting lost in hidden IPs and timing out. For Accenture it actually made it to an IP which was similar to the initial trace IP before hitting hidden IPs and timing out, which I'm assuming should mean they actually reached the server or an adjacent server that was actually hosting the site. 
+
+
 
