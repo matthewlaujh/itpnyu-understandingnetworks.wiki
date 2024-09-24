@@ -13,10 +13,13 @@ I reused a PCB that I designed. It has two switches and a couple of LEDs and run
 
 **Code**
 The original use for the project was that they were networked lamps connected over TCP to send colour information using the switches to control lights on both your lamp and the other lamp as vibe/pressence messagers. It already had most of the functionality that was needed to become a game controller, just had to simplify what I had by remapping the switches to send the "w,a,s,d, connect, disconnect" messages using the HTTP client and I also just reworked the LEDs to correspond to the direction that it was supposed to move and for it to stop pulsing when sending, so that you could see which is being sent at any time.
-
+<br><br>
 [Link to Code Repo](week3/game-controller.ino)
+<br><br>
+***
 
 **Working!**
-
+<br><br>
 [Link to Video](https://drive.google.com/file/d/1gbrcVJHjA_0hyx2bvv44gTI-X4vMl21q/view?usp=sharing)
+<br><br>
 ![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/ca99a642796784b55beaf9043763da28a1d5c764/week3/game-controller.png)
