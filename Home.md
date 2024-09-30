@@ -6,4 +6,4 @@
 
 ### [Week Three — Networked Game Controller](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Three-%E2%80%94-Networked-Game-Controller)
 
-### [Week Four — Ng](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Four-%E2%80%94-Nginx-Web-Server)
+### [Week Four — Nginx Web Server](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Four-%E2%80%94-Nginx-Web-Server)
