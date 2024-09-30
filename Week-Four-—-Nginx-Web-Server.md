@@ -6,8 +6,6 @@ _Write a summary of your work and findings on your blog. We’ll compare notes i
 ***
 No issues setting up the Nginx Web Server, but hit a snag when trying to generate a HTTPS Cert for it. I dug around for awhile and realised that it was because I didn't have AAAA set up for IPV6, so I tried turning that on, but the next problem was that my domain host didn't allow me to add AAAA records to it, so I'm kind of stuck on that now.
 
-`matthewlaujh@itpnyu-understanding-networks:~$ sudo certbot --nginx -d itpnyu-understanding-networks.matthewlaujh.com -d www.itpnyu-understanding-networks.matthewlaujh.com`
-`Saving debug log to /var/log/letsencrypt/letsencrypt.log`
 `Requesting a certificate for itpnyu-understanding-networks.matthewlaujh.com and www.itpnyu-understanding-networks.matthewlaujh.com`
 
 `Certbot failed to authenticate some domains (authenticator: nginx). The Certificate Authority reported these problems:`
