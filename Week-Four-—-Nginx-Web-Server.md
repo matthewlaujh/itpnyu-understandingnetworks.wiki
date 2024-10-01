@@ -17,3 +17,20 @@ No issues setting up the Nginx Web Server, but hit a snag when trying to generat
 
 `Some challenges have failed.`
 `Ask for help or search for solutions at https://community.letsencrypt.org. See the logfile /var/log/letsencrypt/letsencrypt.log or re-run Certbot with -v for more details.`
+
+I contacted the support over at cargo and got them to add the AAAA DNS records for me, I successfully managed to deploy the HTTPS cert this time everything works fine now!
+
+`Saving debug log to /var/log/letsencrypt/letsencrypt.log`
+`Requesting a certificate for itpnyu-understanding-networks.matthewlaujh.com and www.itpnyu-understanding-networks.matthewlaujh.com`
+
+`Successfully received certificate.`
+`Certificate is saved at: /etc/letsencrypt/live/itpnyu-understanding-networks.matthewlaujh.com/fullchain.pem`
+`Key is saved at:         /etc/letsencrypt/live/itpnyu-understanding-networks.matthewlaujh.com/privkey.pem`
+`This certificate expires on 2024-12-30.`
+`These files will be updated when the certificate renews.`
+`Certbot has set up a scheduled task to automatically renew this certificate in the background.`
+
+`Deploying certificate`
+`Successfully deployed certificate for itpnyu-understanding-networks.matthewlaujh.com to /etc/nginx/sites-enabled/itpnyu-understanding-networks.matthewlaujh.com`
+`Successfully deployed certificate for www.itpnyu-understanding-networks.matthewlaujh.com to /etc/nginx/sites-enabled/itpnyu-understanding-networks.matthewlaujh.com`
+`Congratulations! You have successfully enabled HTTPS on https://itpnyu-understanding-networks.matthewlaujh.com and https://www.itpnyu-understanding-networks.matthewlaujh.com`
