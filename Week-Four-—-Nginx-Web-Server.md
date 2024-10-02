@@ -34,3 +34,7 @@ I contacted the support over at cargo and got them to add the AAAA DNS records f
 `Successfully deployed certificate for itpnyu-understanding-networks.matthewlaujh.com to /etc/nginx/sites-enabled/itpnyu-understanding-networks.matthewlaujh.com`
 `Successfully deployed certificate for www.itpnyu-understanding-networks.matthewlaujh.com to /etc/nginx/sites-enabled/itpnyu-understanding-networks.matthewlaujh.com`
 `Congratulations! You have successfully enabled HTTPS on https://itpnyu-understanding-networks.matthewlaujh.com and https://www.itpnyu-understanding-networks.matthewlaujh.com`
+
+[https://itpnyu-understanding-networks.matthewlaujh.com/](https://itpnyu-understanding-networks.matthewlaujh.com/)
+
+Super weird thing is happening now, seems like the site and my main domain wwww.matthewlaujh.com which is my portfolio site, they're taking their turn to stop working, seems like they're rotating between which one stays alive and which one goes down, but sometimes they both stay alive and sometimes they're both down too. Have to do some deeper digging.
