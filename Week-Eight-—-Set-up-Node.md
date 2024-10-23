@@ -2,4 +2,4 @@
 
 
 ***
-Installed node and I think it works? Haven't quite figured out what I want to do with it yet. Will try to have an idea hopefully by class time, maybe, sorry Tom.
+Installed node and I think it works? Haven't quite figured out what I want to do with it yet. Will try to have an idea hopefully by class time, maybe, sorry Tom didn't realise we had to have done something with Node until I saw the email you sent out. I thought we just had to have it installed for class.
