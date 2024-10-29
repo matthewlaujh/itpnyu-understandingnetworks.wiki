@@ -5,6 +5,8 @@ Once you have a web server up and running, [configure it to allow microservices]
 By now you’ve done the hard work of setting up a web site from scratch and of learning to build dynamic services on it. That deserves some recognition. So include links on your blog for next week and/or instuctions on your site’s RESTful API so we can all take a look at each other’s work.
 
 ***
+#[Link to design reference that I mentioned about last class](https://space10.com/)
+
 [Login Microservice Link](https://itpnyu-understanding-networks.matthewlaujh.com/)
 
 Been working with Firebase in Shared Minds and one of the problems cause we hosted our stuff on GitHub and deploy them on Github pages was that we had to put our API keys inside the repo for them to be deployed so learning how to use node for microservices was the right chance to learn how top separate things on the serverside so that the client side could not access my key.
