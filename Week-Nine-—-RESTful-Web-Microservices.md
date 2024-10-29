@@ -5,7 +5,7 @@ Once you have a web server up and running, [configure it to allow microservices]
 By now you’ve done the hard work of setting up a web site from scratch and of learning to build dynamic services on it. That deserves some recognition. So include links on your blog for next week and/or instuctions on your site’s RESTful API so we can all take a look at each other’s work.
 
 ***
-#[Link to design reference that I mentioned about last class](https://space10.com/)
+**[Link to design reference that I mentioned about last class](https://space10.com/)**
 
 [Login Microservice Link](https://itpnyu-understanding-networks.matthewlaujh.com/)
 
