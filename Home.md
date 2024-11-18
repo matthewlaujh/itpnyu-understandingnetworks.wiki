@@ -11,3 +11,5 @@
 ### [Week Eight — Set up Node](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Eight-%E2%80%94-Set-up-Node)
 
 ### [Week Nine — RESTful Web Microservices](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Nine-%E2%80%94-RESTful-Web-Microservices)
+
+### [Week Eleven — MQTT CLient](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Eleven-%E2%80%94-MQTT-Client)
