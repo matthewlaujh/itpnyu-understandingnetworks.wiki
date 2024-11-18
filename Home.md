@@ -8,6 +8,8 @@
 
 ### [Week Four — Nginx Web Server](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Four-%E2%80%94-Nginx-Web-Server)
 
+### [Week Six — Analyse HTTP Logs]()
+
 ### [Week Eight — Set up Node](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Eight-%E2%80%94-Set-up-Node)
 
 ### [Week Nine — RESTful Web Microservices](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Nine-%E2%80%94-RESTful-Web-Microservices)
