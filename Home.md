@@ -16,4 +16,4 @@
 
 ### [Week Eleven — MQTT CLient](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Eleven-%E2%80%94-MQTT-Client)
 
-### [Week Fourteen — Protocol Definitions]()
+### [Week Fourteen — Protocol Definitions](https://github.com/matthewlaujh/itpnyu-understandingnetworks/wiki/Week-Fourteen-%E2%80%94-Protocol-Definitions)
