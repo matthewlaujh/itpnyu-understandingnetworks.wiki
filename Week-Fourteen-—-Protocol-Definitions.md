@@ -20,8 +20,8 @@ Handling functions between layers 1 and 3 on the OSI model:
    - It handles the MAC address management and manages the format of the data between the wireless and wired interfaces. 
 * Network Layer (Layer Three)
    - It handles the IP assignment and routing between different networks.
-
-
+![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WirelessAccessPoint.png
+)
 
 **WiFI Range Extender:**
 _Also known as Booster, Repeaters._
@@ -36,6 +36,7 @@ Handling functions between layers 1 and 3 on the OSI model:
 * Network Layer (Layer Three)
    - It assigns new IP addresses to the clients on its subnet.
 
+![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WiFiRangeExtender.png)
 
 **Mesh WiFi:**
 _Also known as Mesh Router._
@@ -50,9 +51,10 @@ Handling functions between layers 1 and 3 on the OSI model:
 * Network Layer (Layer Three)
    - It maintains the same IP addresses to the clients even when they are connected to different nodes sharing the same network across the mesh.
 
-
+![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WiFiMesh.png)
 
 **Bunch of references that I read up on for the definitions:**
+
 https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/what-is-access-point.html
 https://www.techtarget.com/searchmobilecomputing/definition/access-point
 https://www.geeksforgeeks.org/what-is-a-wireless-access-point/
