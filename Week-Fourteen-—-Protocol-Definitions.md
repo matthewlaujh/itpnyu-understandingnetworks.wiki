@@ -9,6 +9,7 @@ This assignment is best done over the course of the semester, as you encounter t
 
 ***
 **Wireless Access Point:**
+
 _Also known as Routers or could include Routers._
 
 A Wireless Access Point is a networking device that allows other WiFi devices to connect to a wired network. Depending on the model, they could act as router. The difference is that a Wireless Access Point transmits and receives data over a private wireless local area network (WLAN) supporting multiple networks. It can handle multiple connections and be managed centrally. They broadcast radio waves that carry signals providing different IP addresses for the WiFi devices (clients) that are connected to them. They are then connected to an ethernet cable and is connected to other wired networked devices upstream. For the models that could act as a router, they also provide connectivity to the public network. 
@@ -20,10 +21,14 @@ Handling functions between layers 1 and 3 on the OSI model:
    - It handles the MAC address management and manages the format of the data between the wireless and wired interfaces. 
 * Network Layer (Layer Three)
    - It handles the IP assignment and routing between different networks.
+
+
 ![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WirelessAccessPoint.png
 )
 
+
 **WiFI Range Extender:**
+
 _Also known as Booster, Repeaters._
 
 A WiFi Range extender is a networking device that rebroadcasts existing WiFi signals to extend coverage to areas that are out of range or have weak connectivity. It functions as a relay taking the signal from a main router and then creating a second network that expands the range by creating a separate network name (SSID) [usually with a _EXT at the end] which is a separate subnet that receives and transmits data with a different IP address. Depending on the model of the extender, some might have “seamless switching”, but others might require users to manually switch networks if they are moving about the space. They are best used in a location that is halfway between the main router and the dead spots. They vary in coverage, ranging from a few hundred to a couple of thousand square feet depending on hardware, space, and WiFi signal strength, and they typically work better in open spaces.
@@ -36,9 +41,12 @@ Handling functions between layers 1 and 3 on the OSI model:
 * Network Layer (Layer Three)
    - It assigns new IP addresses to the clients on its subnet.
 
+
 ![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WiFiRangeExtender.png)
 
+
 **Mesh WiFi:**
+
 _Also known as Mesh Router._
 
 Mesh WiFi is a set of networking devices that act as multiple interconnected access points to create a single seamless network that provides coverage over a larger area while minimizing the dead spots in between. These access points are also called nodes, and each node is like a router, ensuring multiple points of connectivity. They consist of a main router that exists as part of the mesh as well as other nodes. The difference between the main router and other nodes is that there has to be one main router that is connected to a wired ethernet connection, while the other nodes do not necessarily have to. User’s devices automatically connect to the strongest node as they move around. These nodes communicate with each other to optimise connections by routing data through the shortest possible node routes, although it might have to do several hops to reach the router with each hop reducing the speed slightly, they still provide a stable overall speed throughout the space.   They eliminate dead zones, reduce congestion, and maintain faster speed and bandwidth through the network. They are also easier to scale by adding more nodes to the existing network to expand the coverage.
@@ -51,7 +59,9 @@ Handling functions between layers 1 and 3 on the OSI model:
 * Network Layer (Layer Three)
    - It maintains the same IP addresses to the clients even when they are connected to different nodes sharing the same network across the mesh.
 
+
 ![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WiFiMesh.png)
+
 
 **Bunch of references that I read up on for the definitions:**
 
