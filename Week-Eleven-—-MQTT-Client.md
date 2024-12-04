@@ -5,3 +5,6 @@ Optional: To give yourself an extra challenge, set up a [microservice on your ho
 Write a summary of your work and findings on your blog. We’ll compare notes in class.
 
 ***
+ 
+Followed the Digital Ocean guide on setting up a MQTT Messaging Broker on my server instead.
+
