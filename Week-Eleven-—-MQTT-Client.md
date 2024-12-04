@@ -6,5 +6,6 @@ Write a summary of your work and findings on your blog. We’ll compare notes in
 
 ***
  
-Followed the Digital Ocean guide on setting up a MQTT Messaging Broker on my server instead.
+Followed the [Digital Ocean guide on setting up a MQTT Messaging Broker](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-the-mosquitto-mqtt-messaging-broker-on-ubuntu-18-04) on my server instead.
 
+![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/3b17f2c0f14cf9fc59b27dc555a2ee916b88d438/documentation/mqtt.png)
