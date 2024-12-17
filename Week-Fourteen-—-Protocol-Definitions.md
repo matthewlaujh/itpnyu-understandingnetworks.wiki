@@ -22,10 +22,7 @@ Handling functions between layers 1 and 3 on the OSI model:
 * Network Layer (Layer Three)
    - It handles the IP assignment and routing between different networks.
 
-
-![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WirelessAccessPoint.png
-)
-
+![A diagram highlighting a "Wireless Access Point" connected to the "Internet Service Provider Hardware" via a wired upstream connection. Three clients (devices) connect wirelessly to the access point, represented as dotted lines. The WiFi coverage area is visualized as a single circular zone around the access point.](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WirelessAccessPoint.png)
 
 **WiFI Range Extender:**
 
@@ -42,7 +39,7 @@ Handling functions between layers 1 and 3 on the OSI model:
    - It assigns new IP addresses to the clients on its subnet.
 
 
-![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WiFiRangeExtender.png)
+![A diagram showcasing a "Wireless Access Point/Router" connected to the "Internet Service Provider Hardware" through a wired upstream connection. A "WiFi Extender" is shown receiving a wireless signal from the router and relaying it to extend coverage. Clients (devices) are connected to both the router and extender, depicted with dotted lines. WiFi coverage areas overlap, showing how the extender enhances the network range.](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WiFiRangeExtender.png)
 
 
 **Mesh WiFi:**
@@ -60,7 +57,7 @@ Handling functions between layers 1 and 3 on the OSI model:
    - It maintains the same IP addresses to the clients even when they are connected to different nodes sharing the same network across the mesh.
 
 
-![](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WiFiMesh.png)
+![A diagram depicting a WiFi mesh network setup. It features multiple "WiFi Mesh Nodes" connected wirelessly, with overlapping WiFi coverage areas visualized as circular zones. A "WiFi Mesh Main Router" connects to the "Internet Service Provider Hardware" via a wired connection. Clients (devices) are connected wirelessly to different mesh nodes, with connections represented as dotted lines. The layout illustrates seamless WiFi coverage across a large area.](https://github.com/matthewlaujh/itpnyu-understandingnetworks/blob/544e9e22079101b906b82ead9e6ecbda2d3a0535/week14/WiFiMesh.png)
 
 
 **Bunch of references that I read up on for the definitions:**
